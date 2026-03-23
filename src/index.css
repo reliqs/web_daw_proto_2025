@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-text: #f1f5f9;
+  --color-primary: #3b82f6;
+  --color-device: #1e293b;
+  --color-device-darker: #0f172a;
+  --color-button: #374151;
+  --color-button-hover: #4b5563;
+  --color-handle-input: #f59e0b;
+  --color-handle-output: #3b82f6;
+}
+
+/* Dark Theme (Default) */
+.theme-dark {
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-text: #f1f5f9;
+  --color-primary: #3b82f6;
+  --color-device: #1e293b;
+  --color-device-darker: #0f172a;
+  --color-button: #374151;
+  --color-button-hover: #4b5563;
+  --color-handle-input: #f59e0b;
+  --color-handle-output: #3b82f6;
+}
+
+/* Nord Theme */
+.theme-nord {
+  --color-background: #2e3440;
+  --color-surface: #3b4252;
+  --color-border: #4c566a;
+  --color-text: #eceff4;
+  --color-primary: #88c0d0;
+  --color-device: #3b4252;
+  --color-device-darker: #2e3440;
+  --color-button: #434c5e;
+  --color-button-hover: #4c566a;
+  --color-handle-input: #d08770;
+  --color-handle-output: #88c0d0;
+}
+
+/* Synthwave Theme */
+.theme-synthwave {
+  --color-background: #1a0933;
+  --color-surface: #2d1b4e;
+  --color-border: #ff006e;
+  --color-text: #f7f7f7;
+  --color-primary: #ff006e;
+  --color-device: #2d1b4e;
+  --color-device-darker: #1a0933;
+  --color-button: #462266;
+  --color-button-hover: #5c2d7f;
+  --color-handle-input: #ffbe0b;
+  --color-handle-output: #ff006e;
+}
+
+/* Light Theme */
+.theme-light {
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-border: #cbd5e1;
+  --color-text: #0f172a;
+  --color-primary: #3b82f6;
+  --color-device: #ffffff;
+  --color-device-darker: #f1f5f9;
+  --color-button: #e2e8f0;
+  --color-button-hover: #cbd5e1;
+  --color-handle-input: #f59e0b;
+  --color-handle-output: #3b82f6;
+}
+
+/* Monochrome Theme */
+.theme-monochrome {
+  --color-background: #000000;
+  --color-surface: #1a1a1a;
+  --color-border: #404040;
+  --color-text: #ffffff;
+  --color-primary: #ffffff;
+  --color-device: #1a1a1a;
+  --color-device-darker: #0d0d0d;
+  --color-button: #262626;
+  --color-button-hover: #404040;
+  --color-handle-input: #808080;
+  --color-handle-output: #ffffff;
+}
+
+/* Minimal Theme */
+.theme-minimal {
+  --color-background: #fafafa;
+  --color-surface: #ffffff;
+  --color-border: #e0e0e0;
+  --color-text: #212121;
+  --color-primary: #616161;
+  --color-device: #ffffff;
+  --color-device-darker: #f5f5f5;
+  --color-button: #eeeeee;
+  --color-button-hover: #e0e0e0;
+  --color-handle-input: #9e9e9e;
+  --color-handle-output: #616161;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
