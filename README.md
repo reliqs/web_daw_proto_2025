@@ -31,15 +31,28 @@ Demo -> [Web DAW proto](https://reesebowes.com/web-daw/)
 
 ## Getting Started
 
+**Prerequisites:** Node.js 18+ and npm
+
 ```bash
+# Clone the repository
+git clone https://github.com/reliqs/modular_web_daw_2025-main.git
+cd modular_web_daw_2025-main
+
 # Install dependencies
 npm install
 
 # Start development server
 npm run dev
+```
 
+The app will be available at `http://localhost:5173`.
+
+```bash
 # Build for production
 npm run build
+
+# Preview the production build
+npm run preview
 ```
 
 ## Default Patch
@@ -117,14 +130,13 @@ src/
 
 ## Implementation Notes
 
-This project follows the REACT_FLOW_DAW_IMPLEMENTATION.md guide:
-- React Flow as main interface
-- Custom device nodes with handles
-- Snap-to-grid (20px)
-- Background grid and minimap
-- Default patch loading
-- Audio engine initialization
-- Transport and master controls
+- React Flow as main interface with infinite panning/zooming canvas
+- Custom device nodes with input/output handles for audio routing
+- Snap-to-grid (20px) for clean layout
+- Background grid and minimap for navigation
+- Default patch loads on startup with pre-connected devices
+- Web Audio API engine initialized on first user interaction
+- Transport bar (play/pause/stop/BPM) and master volume controls in taskbar
 
 ## License
 
